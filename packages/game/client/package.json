@@ -1,0 +1,21 @@
+{
+    "name": "@endless_nightmare/game_client",
+    "main": "src/index.ts",
+    "type": "module",
+    "license": "MIT",
+    "exports": {
+        ".": "./src/index.ts",
+        "./scenes": "./src/scenes/index.ts"
+    },
+    "scripts": {
+        "test": "vitest"
+    },
+    "devDependencies": {
+        "vite-tsconfig-paths": "^5.1.4",
+        "vitest": "^4.0.8"
+    },
+    "dependencies": {
+        "@endless_nightmare/game_shared": "workspace:../shared",
+        "socket.io-client": "^4.8.1"
+    }
+}

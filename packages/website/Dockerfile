@@ -1,0 +1,20 @@
+FROM node:20-alpine AS base
+RUN corepack enable
+
+ARG VITE_WSS_URL
+ENV VITE_WSS_URL=$VITE_WSS_URL
+
+WORKDIR /app
+COPY package*.json ./
+COPY packages/website/package*.json ./packages/website/
+COPY packages/game/client/package*.json ./packages/game/client/
+COPY packages/game/shared/package*.json ./packages/game/shared/
+RUN pnpm install --frozen-lockfile
+
+COPY . .
+
+RUN pnpm --filter packages/website run build && \
+    pnpm install --frozen-lockfile --prod --filter packages/website
+
+WORKDIR /app/packages/website
+CMD ["pnpm", "run", "start"]

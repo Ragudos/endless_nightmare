@@ -1,0 +1,7 @@
+.DS_Store
+.env
+tmp/
+dist/
+build/
+node_modules/
+dependency-graph.svg

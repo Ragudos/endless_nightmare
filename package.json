@@ -1,0 +1,21 @@
+{
+    "name": "endless_nightmare",
+    "version": "0.0.1",
+    "main": "index.js",
+    "private": true,
+    "license": "MIT",
+    "packageManager": "pnpm@10.19.0",
+    "scripts": {
+        "dev": "pnpm -r --parallel dev",
+        "dev:website": "pnpm run dev --workspace=packages/website",
+        "dev:game-server": "pnpm run dev --workspace=packages/game/server",
+        "build:server": "pnpm run build --workspace=packages/game/server",
+        "build:website": "pnpm run build --workspace=packages/website",
+        "test": "pnpm -r --parallel test",
+        "test:game-client": "pnpm run dev --workspace=packages/game/client",
+        "test:game-server": "pnpm run dev --workspace=packages/game/server"
+    },
+    "devDependencies": {
+        "dependency-cruiser": "^17.2.0"
+    }
+}

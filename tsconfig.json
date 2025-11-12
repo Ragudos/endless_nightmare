@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+        "target": "es2020",
+        "module": "esnext",
+        "lib": ["DOM", "DOM.Iterable", "ESNext"],
+        "declaration": true,
+        "declarationMap": true,
+        "sourceMap": true,
+        "moduleResolution": "bundler",
+        "skipLibCheck": true,
+        "strict": true,
+        "esModuleInterop": true,
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "incremental": true,
+        "composite": true
+    },
+    "exclude": ["**/node_modules", "**/dist"],
+    "references": [
+        { "path": "./packages/game/client" },
+        { "path": "./packages/game/server" },
+        { "path": "./packages/game/shared" }
+    ]
+}
